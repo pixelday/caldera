@@ -45,4 +45,5 @@ caldera/
   .github/
   .ignore
   .vscode/
+  .zed/
 ```
