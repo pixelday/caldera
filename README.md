@@ -40,8 +40,10 @@ caldera/
 caldera/
   .claude/
   .codex/
+  .cursor/
   .gemini/
   .github/
+  .hermes.md
   .ignore
   .vscode/
   .zed/
