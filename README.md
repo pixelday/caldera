@@ -38,7 +38,6 @@ caldera/
 
 ```
 caldera/
-  CLAUDE.md
   .claude/
   .codex/
   .gemini/
@@ -46,4 +45,5 @@ caldera/
   .ignore
   .vscode/
   .zed/
+  CLAUDE.md
 ```
