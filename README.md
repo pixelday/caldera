@@ -20,7 +20,6 @@ caldera/
       research/
       skills/
     public/
-      archive/
       assets/
       code/
       datasets/
