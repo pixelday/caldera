@@ -12,6 +12,7 @@ caldera/
     private/
       archive/
         _intake-logs/
+      articles/
       assets/
       code/
       datasets/
@@ -19,7 +20,9 @@ caldera/
       documentation/
       research/
       skills/
+      video-transcripts/
     public/
+      articles/
       assets/
       code/
       datasets/
@@ -32,6 +35,8 @@ caldera/
     reflections/
     tools/      
 ```
+
+[corpus.md](corpus.md) says what each `corpus/` folder holds and how to file into it. A folder is made when its first item arrives, so a new Caldera starts with fewer than this.
 
 ## Optional tool-specific customizations:
 
